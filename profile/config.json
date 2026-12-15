@@ -1,0 +1,86 @@
+{
+  "username": "tameraamr",
+  "name": "TAMER",
+  "role": "Computer Engineering & AI student · Full-stack developer",
+  "location": "Rome, Italy",
+
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "left": 26, "top": 40, "size": 460 }
+  },
+
+  "about": [
+    { "message": "feat: building my portfolio at tamer-omar.com", "date": "today" },
+    { "message": "learn: computer engineering & AI at Roma Tre", "date": "this week" },
+    { "message": "ship: Hmodi Aamar, online store + repair tracking", "date": "last month" },
+    { "message": "init: hello, world", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Expo", "icon": "expo" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Git", "icon": "git" }
+  ],
+
+  "projects": [
+    {
+      "name": "ayam-knawyeh",
+      "url": "https://github.com/tameraamr/ayam-knawyeh",
+      "description": "Local news platform: iOS & Android apps, a newsroom dashboard and a REST API in one monorepo, live on the App Store and Google Play.",
+      "language": "TypeScript",
+      "tags": ["React Native", "Next.js", "MongoDB"]
+    },
+    {
+      "name": "TamtechAI",
+      "url": "https://github.com/tameraamr/TamtechAI",
+      "description": "AI market analysis for 270+ stocks, crypto and commodities, with a buy/hold/sell verdict and a trading journal.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "Gemini"]
+    },
+    {
+      "name": "TamF1",
+      "url": "https://github.com/tameraamr/TamF1",
+      "description": "Formula 1 race strategy simulator with a lap-by-lap physics engine and real OpenF1 data. My Harvard CS50W capstone.",
+      "language": "Python",
+      "tags": ["Django", "Chart.js", "OpenF1"]
+    },
+    {
+      "name": "offside",
+      "url": "https://github.com/tameraamr/offside",
+      "description": "Amateur football tournaments in one place: teams, fixtures, results and standings, with an admin dashboard.",
+      "language": "Java",
+      "tags": ["Spring Boot", "PostgreSQL", "Thymeleaf"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/tameraamr", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tameraamr", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:contact@tamer-omar.com", "icon": "mail" },
+    { "label": "Website", "url": "https://tamer-omar.com", "icon": "globe" }
+  ],
+
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "shades": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "shades": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
