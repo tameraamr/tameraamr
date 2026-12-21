@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/tameraamr/ayam-knawyeh"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="ayam-knawyeh: Local news platform: iOS &amp; Android apps, a newsroom dashboard and a REST API in one monorepo, live on the App Store and Google Play."></picture></a>
-  <a href="https://github.com/tameraamr/TamtechAI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="TamtechAI: AI market analysis for 270+ stocks, crypto and commodities, with a buy/hold/sell verdict and a trading journal."></picture></a>
+  <a href="https://tamtech-finance.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="TamtechAI: AI market analysis for 270+ stocks, crypto and commodities, with a buy/hold/sell verdict and a trading journal."></picture></a>
 </p>
 
 <p align="center">

@@ -45,7 +45,7 @@
     },
     {
       "name": "TamtechAI",
-      "url": "https://github.com/tameraamr/TamtechAI",
+      "url": "https://tamtech-finance.com",
       "description": "AI market analysis for 270+ stocks, crypto and commodities, with a buy/hold/sell verdict and a trading journal.",
       "language": "TypeScript",
       "tags": ["Next.js", "FastAPI", "Gemini"]
