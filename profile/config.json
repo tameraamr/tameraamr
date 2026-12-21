@@ -46,7 +46,7 @@
     {
       "name": "TamtechAI",
       "url": "https://tamtech-finance.com",
-      "description": "AI market analysis for 270+ stocks, crypto and commodities, with a buy/hold/sell verdict and a trading journal.",
+      "description": "Stock research that says buy, hold or sell and shows the three reasons and figures behind it. Live demo with sample data.",
       "language": "TypeScript",
       "tags": ["Next.js", "FastAPI", "Gemini"]
     },
